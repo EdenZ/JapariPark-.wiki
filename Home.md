@@ -11,6 +11,6 @@ Welcome to the JapariPark- wiki!
 - <seed_yield:[产量]>
 - <seed_day_required:[天数]>
 
-举个栗子:
-<seed_yield:5>
-<item_type:种子>
+举个栗子:  
+<seed_yield:5>  
+<item_type:种子>  
