@@ -9,3 +9,4 @@ Welcome to the JapariPark- wiki!
 - <item_type:种子|产物>
 - <crop_type:萝卜|土豆|黑加仑>
 - <seed_yield:[产量]>
+- <seed_day_required:[天数]>
