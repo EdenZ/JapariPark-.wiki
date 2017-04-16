@@ -1,3 +1,5 @@
 Welcome to the JapariPark- wiki!
 
-[[Read Notetag usage|NOTETAG]]
+
+[[Read Notetag Usage|NOTETAG]]  
+[[Read Script call|SCRIPT CALL]]
